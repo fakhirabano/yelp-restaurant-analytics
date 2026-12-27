@@ -1,0 +1,13 @@
+# Yelp data must be downloaded from Yelp, never committed
+data/
+*.json
+*.csv
+*.tar
+*.tgz
+# Power BI files embed the imported data
+*.pbix
+# Visual Studio / SSIS build output
+.vs/
+bin/
+obj/
+*.user
