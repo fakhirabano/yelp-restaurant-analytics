@@ -103,3 +103,7 @@ The SSIS package and Power BI file are not included. Their design is described i
 - A restaurant can have several categories, so category counts overlap.
 - The findings are associations. They do not show that one thing causes another.
 - City figures can differ slightly between the MongoDB queries and the dashboards, because the ETL merged different spellings of the same city.
+
+## Use of AI tools
+
+I used AI tools to help fix MongoDB queries, resolve errors and work through performance bottlenecks, and to prepare this documentation. I reviewed the results and take responsibility for my contributions.
